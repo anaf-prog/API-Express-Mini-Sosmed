@@ -1,0 +1,9 @@
+### Editor ###
+.vscode/
+.idea/
+
+### Node ###
+node_modules/
+
+### Logs ###
+logs/
